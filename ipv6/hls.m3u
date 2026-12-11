@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://192.168.2.100:48080/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-10 15:25:24
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-11 07:24:06
 http://192.168.2.100:48080/hls/c4fa51fe4984f24b3b8e485d.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="cctv1.png" group-title="📺央视频道",CCTV-1
 http://192.168.2.100:48080/hls/c4fa51fe4984f24b3b8e485d.m3u8
@@ -63,6 +63,8 @@ http://192.168.2.100:48080/hls/05021cbcf63c43bac08d058e.m3u8
 http://192.168.2.100:48080/hls/f19bde0273002fd1f92a3f49.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="📺央视频道",CCTV-4
 http://192.168.2.100:48080/hls/0e7f73c46c2a83978e25266f.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
+http://192.168.2.100:48080/hls/70dc771b6aea60a8701f181f.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
 http://192.168.2.100:48080/hls/06663791d3c6e669c8d18d57.m3u8
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
@@ -248,6 +250,8 @@ http://192.168.2.100:48080/hls/ecd658b77dc3164ae4cbe43c.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png" group-title="📺央视频道",CCTV-13
 http://192.168.2.100:48080/hls/ae52262b063bc9e1ea999acb.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
+http://192.168.2.100:48080/hls/04beb1453ffe8750cb80bdc9.m3u8
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://192.168.2.100:48080/hls/bac2308fae4901f0af981cc5.m3u8
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺央视频道",CCTV-13
 http://192.168.2.100:48080/hls/bd5992824678aaf77523eff3.m3u8
@@ -376,13 +380,7 @@ http://192.168.2.100:48080/hls/8f0ffb1f0d036773fffef267.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
 http://192.168.2.100:48080/hls/a17509c9ae78b1f93fe3731f.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://192.168.2.100:48080/hls/6aa93702b3814824663dd925.m3u8
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://192.168.2.100:48080/hls/59991cdf4b3ed4bb362037c1.m3u8
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://192.168.2.100:48080/hls/6fe12c25efca045857dc8a61.m3u8
-#EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
-http://192.168.2.100:48080/hls/0ea81528ebc5fe2fcb5effe6.m3u8
+http://192.168.2.100:48080/hls/1373f9a51348825cf0790bd2.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="zhejiang.png" group-title="📡卫视频道",浙江卫视
 http://192.168.2.100:48080/hls/8586033c3ca3b35ec048183e.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="depend/png/浙江卫视.png" group-title="📡卫视频道",浙江卫视
