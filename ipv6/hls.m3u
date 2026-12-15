@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="http://192.168.2.100:48080/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-14 15:26:19
-http://192.168.2.100:48080/hls/a161cb8ba4be0f943ac06e5f.m3u8
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-15 07:36:15
+http://192.168.2.100:48080/hls/70dc771b6aea60a8701f181f.m3u8
+#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺央视频道",CCTV-4
+http://192.168.2.100:48080/hls/70dc771b6aea60a8701f181f.m3u8
 #EXTINF:-1 tvg-id="CETV-2" tvg-name="CETV-2" tvg-logo="https://live.fanmingming.cn/tv/中国教育2台.png" group-title="📺央视频道",CETV-2
 http://192.168.2.100:48080/hls/a161cb8ba4be0f943ac06e5f.m3u8
 #EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-3.png" group-title="📺央视频道",CETV-3
@@ -11,8 +13,44 @@ http://192.168.2.100:48080/hls/84a0e42329aab06b7f2c22b8.m3u8
 http://192.168.2.100:48080/hls/8d7035c2cc5c0f4e5f676001.m3u8
 #EXTINF:-1 tvg-id="CETV-3" tvg-name="CETV-3" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-3.png" group-title="📺央视频道",CETV-3
 http://192.168.2.100:48080/hls/94b24d7db102f7a8965dc2d5.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="guangdong.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/b8264f622d2d3d1440d02b71.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="depend/png/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/aeab36912d454cd17801e6d1.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="depend/png/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/aae98b8ff68a8300e4574bc3.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.cn/tv/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/848aad944784767c126a9ba0.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/c9e7cefe53300e7eeb686e32.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/a22b108d0ded0fb7b1848cc3.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/05147051b1a726569dce835c.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/8f0ffb1f0d036773fffef267.m3u8
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡卫视频道",广东卫视
+http://192.168.2.100:48080/hls/a17509c9ae78b1f93fe3731f.m3u8
 #EXTINF:-1 tvg-id="香港卫视" tvg-name="香港卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/香港卫视.png" group-title="📡卫视频道",香港卫视
 http://192.168.2.100:48080/hls/1373f9a51348825cf0790bd2.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="shenzhen.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/97e0237ff8dede44523c560f.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="depend/png/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/5da367d484dd1b8f01dec509.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="depend/png/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/c91193dd77b10fb5c49ee377.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.cn/tv/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/48b98054daa83e3cb065f6af.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/6eff5a1fbe6b882745f29a97.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/b0622ebf1fcfed551b9cf1e9.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/766c081835474b4f0767e955.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/1e080ba10eb8bf2300f96137.m3u8
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡卫视频道",深圳卫视
+http://192.168.2.100:48080/hls/92ca67a3ed8c042f7f900048.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="guangdong.png" group-title="☘️广东频道",广东卫视
 http://192.168.2.100:48080/hls/b8264f622d2d3d1440d02b71.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="depend/png/广东卫视.png" group-title="☘️广东频道",广东卫视
