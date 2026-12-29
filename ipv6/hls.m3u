@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://192.168.2.100:48080/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️正在更新中，刷新获取最新结果",2026-12-29 07:59:40
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-29 08:09:41
 http://192.168.2.100:48080/hls/dee30665335cb74c2ca2bd08.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="depend/png/CCTV1.png" group-title="📺央视频道",CCTV-1
 http://192.168.2.100:48080/hls/dee30665335cb74c2ca2bd08.m3u8
@@ -497,8 +497,6 @@ http://192.168.2.100:48080/hls/b8faebeea294f35e7b0966a9.m3u8
 http://192.168.2.100:48080/hls/49211fe8fb47c64ccb5ad29c.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海南卫视.png" group-title="📡卫视频道",海南卫视
 http://192.168.2.100:48080/hls/7c9edf90beb9e6e1e74f75db.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.cn/tv/海南卫视.png" group-title="📡卫视频道",海南卫视
-http://192.168.2.100:48080/hls/010f972234a79d02ecceb43d.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="depend/png/河北卫视.png" group-title="📡卫视频道",河北卫视
 http://192.168.2.100:48080/hls/fc7049f1b63c628f29f1014d.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="depend/png/河北卫视.png" group-title="📡卫视频道",河北卫视
