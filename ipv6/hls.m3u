@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://192.168.2.100:48080/epg/epg.gz"
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️正在更新中，刷新获取最新结果",2026-12-31 08:00:01
+#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-31 08:14:27
 http://192.168.2.100:48080/hls/dee30665335cb74c2ca2bd08.m3u8
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="depend/png/CCTV1.png" group-title="📺央视频道",CCTV-1
 http://192.168.2.100:48080/hls/dee30665335cb74c2ca2bd08.m3u8
@@ -229,8 +229,6 @@ http://192.168.2.100:48080/hls/62fae8f97b1cdbaf144bdab2.m3u8
 http://192.168.2.100:48080/hls/7c994f96dd8b29ccb0e6babc.m3u8
 #EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="📺央视频道",CCTV-15
 http://192.168.2.100:48080/hls/7a4b81d95f9f46c08c319a29.m3u8
-#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV15.png" group-title="📺央视频道",CCTV-15
-http://192.168.2.100:48080/hls/29d9a0e3d5a8370099360e4b.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="depend/png/CCTV16.png" group-title="📺央视频道",CCTV-16
 http://192.168.2.100:48080/hls/7137439b843de6bbe8d269df.m3u8
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png" group-title="📺央视频道",CCTV-16
@@ -265,8 +263,6 @@ http://192.168.2.100:48080/hls/17d5cfda32689d070d5ac2ec.m3u8
 http://192.168.2.100:48080/hls/b93b591a038193ed894ba84a.m3u8
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-1.png" group-title="📺央视频道",CETV-1
 http://192.168.2.100:48080/hls/2bbdd53b0ca948de9eb31da4.m3u8
-#EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://live.fanmingming.cn/tv/CETV1.png" group-title="📺央视频道",CETV-1
-http://192.168.2.100:48080/hls/cdf47f72df8ed7124a94ea28.m3u8
 #EXTINF:-1 tvg-id="CETV-2" tvg-name="CETV-2" tvg-logo="https://live.fanmingming.cn/tv/中国教育2台.png" group-title="📺央视频道",CETV-2
 http://192.168.2.100:48080/hls/a161cb8ba4be0f943ac06e5f.m3u8
 #EXTINF:-1 tvg-id="CETV-2" tvg-name="CETV-2" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CETV-2.png" group-title="📺央视频道",CETV-2
@@ -349,8 +345,6 @@ http://192.168.2.100:48080/hls/c70a73820212b10a2dadfd94.m3u8
 http://192.168.2.100:48080/hls/d039b908e29148c2920c57f2.m3u8
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="📡卫视频道",北京卫视
 http://192.168.2.100:48080/hls/3c9a2b10e96b495be67450e5.m3u8
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.cn/tv/北京卫视.png" group-title="📡卫视频道",北京卫视
-http://192.168.2.100:48080/hls/b521ce1e4a23181873c9b141.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="depend/png/湖北卫视.png" group-title="📡卫视频道",湖北卫视
 http://192.168.2.100:48080/hls/bbb72fbaef02acf9d8cf9064.m3u8
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="depend/png/湖北卫视.png" group-title="📡卫视频道",湖北卫视
@@ -503,8 +497,6 @@ http://192.168.2.100:48080/hls/b8faebeea294f35e7b0966a9.m3u8
 http://192.168.2.100:48080/hls/49211fe8fb47c64ccb5ad29c.m3u8
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海南卫视.png" group-title="📡卫视频道",海南卫视
 http://192.168.2.100:48080/hls/7c9edf90beb9e6e1e74f75db.m3u8
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.cn/tv/海南卫视.png" group-title="📡卫视频道",海南卫视
-http://192.168.2.100:48080/hls/010f972234a79d02ecceb43d.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="depend/png/河北卫视.png" group-title="📡卫视频道",河北卫视
 http://192.168.2.100:48080/hls/fc7049f1b63c628f29f1014d.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="depend/png/河北卫视.png" group-title="📡卫视频道",河北卫视
